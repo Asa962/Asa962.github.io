@@ -436,6 +436,8 @@ body.playing .crest{opacity:0}
   .idx-body{padding-top:12px}
   #index .idx-stage{--fw:clamp(104px,10.5vw,140px)}
 }
+.player.von .cover{opacity:0;pointer-events:none}
+.player .cover .lb.wait{color:#fff}
 </style>
 </head>
 <body>
@@ -540,8 +542,8 @@ body.playing .crest{opacity:0}
     <div class="box">
       <div class="cap"><span class="idx">01</span><h3>时尚线<span class="en">WEAR</span></h3></div>
       <div class="player" data-src="assets/video/wear_s.mp4" data-poster="assets/poster/wear.jpg" data-dur="00:50">
-        <video class="v" playsinline preload="metadata" src="assets/video/wear_s.mp4" poster="assets/poster/wear.jpg" muted></video>
-        <div class="cover"><img src="assets/poster/wear.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY</span></div></div>
+        <video class="v" playsinline preload="none" src="assets/video/wear_s.mp4" poster="assets/poster/wear.jpg" muted></video>
+        <div class="cover"><img loading="lazy" decoding="async" src="assets/poster/wear.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY</span></div></div>
         <div class="ui"><div class="rail"><div class="track"><div class="fill"></div></div><div class="knob"></div></div>
           <div class="ctl"><div class="l"><button class="pause">暂停</button></div><span class="tc">00:00 / 00:50</span></div></div>
       </div>
@@ -553,8 +555,8 @@ body.playing .crest{opacity:0}
     <div class="box">
       <div class="cap"><span class="idx">02</span><h3>电影式短片<span class="en">FILM · 配乐自制</span></h3></div>
       <div class="player" data-src="assets/video/film_s.mp4" data-poster="assets/poster/film.jpg" data-dur="00:46">
-        <video class="v" playsinline preload="metadata" src="assets/video/film_s.mp4" poster="assets/poster/film.jpg" muted></video>
-        <div class="cover"><img src="assets/poster/film.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY</span></div></div>
+        <video class="v" playsinline preload="none" src="assets/video/film_s.mp4" poster="assets/poster/film.jpg" muted></video>
+        <div class="cover"><img loading="lazy" decoding="async" src="assets/poster/film.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY</span></div></div>
         <div class="ui"><div class="rail"><div class="track"><div class="fill"></div></div><div class="knob"></div></div>
           <div class="ctl"><div class="l"><button class="pause">暂停</button></div><span class="tc">00:00 / 00:46</span></div></div>
       </div>
@@ -571,8 +573,8 @@ body.playing .crest{opacity:0}
     <div class="box">
       <div class="cap"><span class="idx">03</span><h3>中式<span class="en">CHINESE</span></h3></div>
       <div class="player" data-src="assets/video/glaze_s.mp4" data-poster="assets/poster/glaze.jpg" data-dur="01:04">
-        <video class="v" playsinline preload="metadata" src="assets/video/glaze_s.mp4" poster="assets/poster/glaze.jpg" muted></video>
-        <div class="cover"><img src="assets/poster/glaze.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY</span></div></div>
+        <video class="v" playsinline preload="none" src="assets/video/glaze_s.mp4" poster="assets/poster/glaze.jpg" muted></video>
+        <div class="cover"><img loading="lazy" decoding="async" src="assets/poster/glaze.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY</span></div></div>
         <div class="ui"><div class="rail"><div class="track"><div class="fill"></div></div><div class="knob"></div></div>
           <div class="ctl"><div class="l"><button class="pause">暂停</button></div><span class="tc">00:00 / 01:04</span></div></div>
       </div>
@@ -584,8 +586,8 @@ body.playing .crest{opacity:0}
     <div class="box">
       <div class="cap"><span class="idx">04</span><h3>IP 动画<span class="en">IP FILM</span></h3></div>
       <div class="player" data-src="assets/video/ip_s.mp4" data-poster="assets/poster/ip.jpg" data-dur="00:34">
-        <video class="v" playsinline preload="metadata" src="assets/video/ip_s.mp4" poster="assets/poster/ip.jpg" muted></video>
-        <div class="cover"><img src="assets/poster/ip.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY</span></div></div>
+        <video class="v" playsinline preload="none" src="assets/video/ip_s.mp4" poster="assets/poster/ip.jpg" muted></video>
+        <div class="cover"><img loading="lazy" decoding="async" src="assets/poster/ip.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY</span></div></div>
         <div class="ui"><div class="rail"><div class="track"><div class="fill"></div></div><div class="knob"></div></div>
           <div class="ctl"><div class="l"><button class="pause">暂停</button></div><span class="tc">00:00 / 00:34</span></div></div>
       </div>
@@ -619,7 +621,7 @@ body.playing .crest{opacity:0}
       <ul><li>WEB CODING</li><li>产品设计</li><li>双模型互检</li><li>本地运行</li></ul>
     </div>
     <div class="figs">
-      <figure><img src="assets/app/brief-ui.jpg" alt="Brief 生成器主界面"><div class="note">BRIEF STUDIO · 主界面</div></figure>
+      <figure><img loading="lazy" decoding="async" src="assets/app/brief-ui.jpg" alt="Brief 生成器主界面"><div class="note">BRIEF STUDIO · 主界面</div></figure>
     </div>
   </div>
 
@@ -635,8 +637,8 @@ body.playing .crest{opacity:0}
     <div class="figs">
       <div class="phone">
         <div class="player vertical" data-src="assets/app/miniprogram_s.mp4" data-poster="assets/app/dev-record.jpg" data-dur="00:05">
-          <video class="v" playsinline preload="metadata" src="assets/app/miniprogram_s.mp4" poster="assets/app/dev-record.jpg" muted></video>
-          <div class="cover"><img src="assets/app/dev-record.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY · 05″</span></div></div>
+          <video class="v" playsinline preload="none" src="assets/app/miniprogram_s.mp4" poster="assets/app/dev-record.jpg" muted></video>
+          <div class="cover"><img loading="lazy" decoding="async" src="assets/app/dev-record.jpg" alt=""><div class="pl"><div class="circle"><i></i></div><span class="lb">PLAY · 05″</span></div></div>
           <div class="ui"><div class="rail"><div class="track"><div class="fill"></div></div><div class="knob"></div></div>
             <div class="ctl"><div class="l"></div><span class="tc">00:00 / 00:05</span></div></div>
         </div>
@@ -662,8 +664,8 @@ body.playing .crest{opacity:0}
       </div>
     </div>
     <div class="figs">
-      <figure class="fig-suno"><img src="assets/app/suno.jpg" alt=""><div class="note">01</div></figure>
-      <figure><img src="assets/app/protools.jpg" alt=""><div class="note">02</div></figure>
+      <figure class="fig-suno"><img loading="lazy" decoding="async" src="assets/app/suno.jpg" alt=""><div class="note">01</div></figure>
+      <figure><img loading="lazy" decoding="async" src="assets/app/protools.jpg" alt=""><div class="note">02</div></figure>
     </div>
   </div>
 </section>
@@ -681,10 +683,10 @@ body.playing .crest{opacity:0}
     <div class="caseitem"><b>03</b><h4>物料 · 质感提升</h4><p>为「质控调光」单独做一套流程：保住人物结构与肤色，只调光影和质感，出图能直接进物料。</p></div>
   </div>
   <div class="slides">
-    <figure><img src="assets/case/case01.jpg" alt=""><figcaption>01 / 封面</figcaption></figure>
-    <figure><img src="assets/case/case02.jpg" alt=""><figcaption>02 / 香氛呈现路径</figcaption></figure>
-    <figure><img src="assets/case/case03.jpg" alt=""><figcaption>03 / 经典高定</figcaption></figure>
-    <figure><img src="assets/case/case04.jpg" alt=""><figcaption>04 / 物料与调光</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="assets/case/case01.jpg" alt=""><figcaption>01 / 封面</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="assets/case/case02.jpg" alt=""><figcaption>02 / 香氛呈现路径</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="assets/case/case03.jpg" alt=""><figcaption>03 / 经典高定</figcaption></figure>
+    <figure><img loading="lazy" decoding="async" src="assets/case/case04.jpg" alt=""><figcaption>04 / 物料与调光</figcaption></figure>
   </div>
 </section>
 
@@ -692,7 +694,7 @@ body.playing .crest{opacity:0}
 <section class="tools">
   <div class="head"><h2>工具</h2><span>TOOLS / DAILY STACK</span></div>
   <div class="toolstack" id="toolstack">
-<div class="tool"><img src="assets/tools/jimeng.png" alt="即梦"><b>即梦</b></div><div class="tool"><img src="assets/tools/doubao.png" alt="豆包"><b>豆包</b></div><div class="tool"><img src="assets/tools/deepseek.png" alt="DeepSeek"><b>DeepSeek</b></div><div class="tool"><img src="assets/tools/kimi.png" alt="Kimi"><b>Kimi</b></div><div class="tool"><img src="assets/tools/minimax.png" alt="MiniMax"><b>MiniMax</b></div><div class="tool fig"><svg viewBox="0 0 24 36" aria-label="Figma"><path fill="#F24E1E" d="M6 0h6v12H6A6 6 0 0 1 6 0z"/><path fill="#FF7262" d="M12 0h6a6 6 0 0 1 0 12h-6z"/><path fill="#A259FF" d="M6 12h6v12H6a6 6 0 0 1 0-12z"/><circle fill="#1ABCFE" cx="18" cy="18" r="6"/><path fill="#0ACF83" d="M6 24h6v6a6 6 0 1 1-6-6z"/></svg><b>Figma</b></div><div class="tool"><img src="assets/tools/canva.png" alt="Canva"><b>Canva</b></div><div class="tool"><img src="assets/tools/jianying.png" alt="剪映"><b>剪映</b></div><div class="tool"><img src="assets/tools/processon.png" alt="ProcessOn"><b>ProcessOn</b></div><div class="tool"><img src="assets/tools/wps.png" alt="WPS"><b>WPS</b></div><div class="tool"><img src="assets/tools/garageband.png" alt="库乐队"><b>库乐队</b></div><div class="tool"><img src="assets/tools/keynote.png" alt="Keynote"><b>Keynote</b></div><div class="tool"><img src="assets/tools/chrome.png" alt="Chrome"><b>Chrome</b></div><div class="tool"><img src="assets/tools/workbuddy.png" alt="WorkBuddy"><b>WorkBuddy</b></div>
+<div class="tool"><img loading="lazy" decoding="async" src="assets/tools/jimeng.png" alt="即梦"><b>即梦</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/doubao.png" alt="豆包"><b>豆包</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/deepseek.png" alt="DeepSeek"><b>DeepSeek</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/kimi.png" alt="Kimi"><b>Kimi</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/minimax.png" alt="MiniMax"><b>MiniMax</b></div><div class="tool fig"><svg viewBox="0 0 24 36" aria-label="Figma"><path fill="#F24E1E" d="M6 0h6v12H6A6 6 0 0 1 6 0z"/><path fill="#FF7262" d="M12 0h6a6 6 0 0 1 0 12h-6z"/><path fill="#A259FF" d="M6 12h6v12H6a6 6 0 0 1 0-12z"/><circle fill="#1ABCFE" cx="18" cy="18" r="6"/><path fill="#0ACF83" d="M6 24h6v6a6 6 0 1 1-6-6z"/></svg><b>Figma</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/canva.png" alt="Canva"><b>Canva</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/jianying.png" alt="剪映"><b>剪映</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/processon.png" alt="ProcessOn"><b>ProcessOn</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/wps.png" alt="WPS"><b>WPS</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/garageband.png" alt="库乐队"><b>库乐队</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/keynote.png" alt="Keynote"><b>Keynote</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/chrome.png" alt="Chrome"><b>Chrome</b></div><div class="tool"><img loading="lazy" decoding="async" src="assets/tools/workbuddy.png" alt="WorkBuddy"><b>WorkBuddy</b></div>
   </div>
 </section>
 
@@ -815,18 +817,6 @@ body.playing .crest{opacity:0}
     if(e.key==='Enter'){go(ids[((Math.round(pos)%n)+n)%n]);}
   });
 
-  /* 接近视口时提前缓冲，点开就能播 */
-  if('IntersectionObserver' in window){
-    var pre=new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if(!e.isIntersecting)return;
-        var v=e.target.querySelector('video');
-        if(v&&v.preload!=='auto'){v.preload='auto';v.load();}
-        pre.unobserve(e.target);
-      });
-    },{rootMargin:'420px 0px'});
-    [].forEach.call(document.querySelectorAll('.player'),function(p){pre.observe(p);});
-  }
 
   /* 显影灯 */
   var medias=[].slice.call(document.querySelectorAll('.media')),lastMove=Date.now(),px=null,py=null;
@@ -888,9 +878,11 @@ body.playing .crest{opacity:0}
       [].forEach.call(document.querySelectorAll('audio'),function(o){o.pause();});
       v.muted=false;
       var pr=v.play(); if(pr&&pr.catch)pr.catch(function(){});
-      p.classList.add('playing'); if(pb)pb.textContent='暂停';
+      p.classList.add('playing','wait'); if(pb)pb.textContent='暂停';
+      var lb=p.querySelector('.lb'); if(lb){lb.textContent='LOADING';lb.classList.add('wait');}
     }
-    function pause(){v.pause();p.classList.remove('playing');if(pb)pb.textContent='播放';}
+    function pause(){v.pause();p.classList.remove('playing','wait');if(pb)pb.textContent='播放';
+      var lb=p.querySelector('.lb'); if(lb){lb.textContent='PLAY';lb.classList.remove('wait');}}
     if(cover)cover.addEventListener('click',play);
     var hideT=null;
     function showUI(){
@@ -901,6 +893,24 @@ body.playing .crest{opacity:0}
     p.addEventListener('pointermove',showUI);
     p.addEventListener('pointerdown',showUI);
     p.addEventListener('pointerleave',function(){ if(!v.paused) p.classList.remove('ui-on'); });
+    v.addEventListener('playing',function(){
+      p.classList.remove('wait');p.classList.add('von');
+      var lb=p.querySelector('.lb'); if(lb){lb.textContent='PLAY';lb.classList.remove('wait');}
+      p.classList.remove('reading');
+    });
+    v.addEventListener('progress',function(){
+      if(!p.classList.contains('wait'))return;
+      var lb=p.querySelector('.lb'); if(!lb)return;
+      try{
+        var b=v.buffered,d=v.duration;
+        if(b.length&&d){lb.textContent='LOADING '+Math.min(99,Math.round(b.end(b.length-1)/d*100))+'%';}
+      }catch(e){}
+    });
+    v.addEventListener('error',function(){
+      p.classList.remove('wait');
+      p.classList.add('von');
+      var lb=p.querySelector('.lb'); if(lb){lb.textContent='PLAY';lb.classList.remove('wait');}
+    });
     v.addEventListener('play',function(){ showUI(); });
     v.addEventListener('pause',function(){ p.classList.add('ui-on'); if(hideT)clearTimeout(hideT); });
 
@@ -932,9 +942,6 @@ body.playing .crest{opacity:0}
     function endSeek(){seeking=false;p.classList.remove('seeking');}
     rail.addEventListener('pointerup',endSeek);
     rail.addEventListener('pointercancel',endSeek);
-    if('IntersectionObserver' in window){
-      new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting)load();});},{rootMargin:'500px'}).observe(p);
-    }
   });
 
   /* 音频 */
